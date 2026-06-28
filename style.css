@@ -1,0 +1,275 @@
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f1020;
+  color: white;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* HEADER */
+
+.site-header {
+  background: #14162b;
+}
+
+.navbar {
+  width: 90%;
+  max-width: 1100px;
+
+  margin: auto;
+
+  padding: 20px 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 30px;
+}
+
+.logo span {
+  color: #ff4d8d;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  width: 90%;
+  max-width: 1100px;
+
+  margin: 40px auto;
+
+  padding: 80px 50px;
+
+  border-radius: 30px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 40px;
+
+  /* Replace with your own image */
+  background:
+    linear-gradient(rgba(10, 10, 30, 0.75), rgba(10, 10, 30, 0.75)),
+    url("images/music.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-text {
+  max-width: 550px;
+}
+
+.festival-tag {
+  display: inline-block;
+
+  padding: 10px 18px;
+
+  background: #ff4d8d;
+
+  border-radius: 50px;
+
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: 60px;
+
+  margin-bottom: 20px;
+}
+
+.button {
+  display: inline-block;
+
+  margin-top: 25px;
+
+  padding: 14px 24px;
+
+  background: #ff4d8d;
+
+  color: white;
+
+  border-radius: 10px;
+}
+
+/* HERO CARD */
+
+.hero-card {
+  background: rgba(255, 255, 255, 0.12);
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  width: 300px;
+}
+
+/* SECTION */
+
+.section {
+  width: 90%;
+
+  max-width: 1100px;
+
+  margin: 80px auto;
+}
+
+.section-title {
+  text-align: center;
+
+  margin-bottom: 40px;
+}
+
+.section-title p {
+  color: #ff4d8d;
+
+  font-weight: bold;
+}
+
+.section-title h2 {
+  font-size: 40px;
+}
+
+/* SCHEDULE */
+
+.schedule-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+.event-card {
+  background: #171a33;
+
+  padding: 30px;
+
+  border-radius: 20px;
+}
+
+.time {
+  color: #ff4d8d;
+
+  margin: 10px 0;
+}
+
+/* LINEUP */
+
+.lineup {
+  background: #171a33;
+
+  padding: 30px;
+
+  border-radius: 20px;
+}
+
+.row {
+  display: grid;
+
+  grid-template-columns: 2fr 1fr 1fr;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid #303350;
+}
+
+.heading {
+  font-weight: bold;
+
+  color: #ff4d8d;
+}
+
+/* TICKET */
+
+.ticket-box {
+  background: #171a33;
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  text-align: center;
+}
+
+.ticket-box h3 {
+  font-size: 32px;
+
+  margin-bottom: 20px;
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 30px;
+
+  text-align: center;
+
+  background: #14162b;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .schedule-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 50px 25px;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+}
